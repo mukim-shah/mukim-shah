@@ -75,7 +75,7 @@ I'm **Mukim Shah**, an AI-focused developer from Ahmedabad, India. I build backe
 <td width="50%" valign="top">
 
 <a href="https://github.com/mukim-shah/smart-ticket-automation-system">
-<img src="https://opengraph.githubassets.com/1/mukim-shah/smart-ticket-automation-system" width="100%" alt="Smart Ticket Automation System" />
+<img   src="https://raw.githubusercontent.com/mukim-shah/smart-ticket-automation-system/main/screenshots/workflow-overview.png"   width="100%"   alt="Smart Ticket Automation System - n8n Workflow Preview" /> width="100%" alt="Smart Ticket Automation System" />
 </a>
 
 **Smart Ticket Automation System**
