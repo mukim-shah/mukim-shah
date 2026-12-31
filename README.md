@@ -74,15 +74,22 @@ I'm **Mukim Shah**, an AI-focused developer from Ahmedabad, India. I build backe
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/mukim-shah/smart-ticket-automation-system">
-<img   src="https://raw.githubusercontent.com/mukim-shah/smart-ticket-automation-system/main/screenshots/workflow-overview.png"   width="100%"   alt="Smart Ticket Automation System - n8n Workflow Preview" /> width="100%" alt="Smart Ticket Automation System" />
-</a>
+  <a href="https://github.com/mukim-shah/smart-ticket-automation-system">
+    <img
+      src="https://raw.githubusercontent.com/mukim-shah/smart-ticket-automation-system/main/screenshots/workflow-overview.png"
+      width="100%"
+      alt="Smart Ticket Automation System - Workflow Preview"
+    />
+  </a>
 
-**Smart Ticket Automation System**
+  <h3>Smart Ticket Automation System</h3>
 
-<a href="https://github.com/mukim-shah/smart-ticket-automation-system">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-D71920?style=for-the-badge&logo=github" alt="View project" />
-</a>
+  <a href="https://github.com/mukim-shah/smart-ticket-automation-system">
+    <img
+      src="https://img.shields.io/badge/VIEW%20PROJECT-D71920?style=for-the-badge&logo=github"
+      alt="View Project"
+    />
+  </a>
 
 </td>
 </tr>
